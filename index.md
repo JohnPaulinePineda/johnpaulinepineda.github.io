@@ -761,9 +761,9 @@ This [project](https://public.tableau.com/app/profile/john.pauline.pineda/viz/Sp
 
 ### Scientific Research Papers
 
-[**Cancer Communications** : Genomic Imprinting Biomarkers for Cervical Cancer Risk Stratification](https://onlinelibrary.wiley.com/doi/10.1002/cac2.12617)
+[**Cancer Communications** : Genomic Imprinting Biomarkers for Cervical Cancer Risk Stratification](https://spj.science.org/doi/10.1002/cac2.12617)
 <br><br>
-This [paper](https://onlinelibrary.wiley.com/doi/10.1002/cac2.12617) is a collaborative study on formulating a cervical malignancy risk prediction model using epigenetic imprinting biomarkers. Statistical methods were applied accordingly during differential analysis; gene screening study; and diagnostic classification model building, optimization and validation. The area under the receiver operating characteristics curve (AUROC) metric was used to measure the discrimination power of the candidate predictors, with the classification performance of the candidate models evaluated using the sensitivity, specificity, positive predictive value (PPV) and negative predictive value (NPV) metrics. The final prediction model was internally validated using a 500-cycle optimism-adjusted bootstrap and externally validated using an independent cohort.
+This [paper](https://spj.science.org/doi/10.1002/cac2.12617) is a collaborative study on formulating a cervical malignancy risk prediction model using epigenetic imprinting biomarkers. Statistical methods were applied accordingly during differential analysis; gene screening study; and diagnostic classification model building, optimization and validation. The area under the receiver operating characteristics curve (AUROC) metric was used to measure the discrimination power of the candidate predictors, with the classification performance of the candidate models evaluated using the sensitivity, specificity, positive predictive value (PPV) and negative predictive value (NPV) metrics. The final prediction model was internally validated using a 500-cycle optimism-adjusted bootstrap and externally validated using an independent cohort.
 
 ---
 
@@ -798,7 +798,7 @@ This [paper](https://www.umbjournal.org/article/S0301-5629(25)00156-5/abstract) 
 - [**Journal of Thoracic Oncology** : Epigenetic Imprinted Genes as Biomarkers for the Proactive Detection and Accurate Presurgical Diagnosis of Small Lung Nodules](https://www.jto.org/article/S1556-0864(21)00820-0/fulltext)
 - [**Journal of Clinical Oncology** : Effect of Epigenetic Imprinting Biomarkers in Urine Exfoliated Cells (UEC) on the Diagnostic Accuracy of Low-Grade Bladder Cancer](https://ascopubs.org/doi/10.1200/JCO.2020.38.15_suppl.e17027)
 - [**Journal of Clinical Oncology** : Epigenetic Imprinted Gene Biomarkers Significantly Improve the Accuracy of Presurgical Bronchoscopy Diagnosis of Lung Cancer](https://ascopubs.org/doi/10.1200/JCO.2020.38.15_suppl.e21055)
-- [**American Journal of Respiratory and Critical Care Medicine** : Quantitative Chromogenic Imprinted Gene In Situ Hybridization (QCIGISH) Technique Could Diagnose Lung Cancer Accurately](https://www.atsjournals.org/doi/10.1164/ajrccm-conference.2020.201.1_MeetingAbstracts.A4452)
+- [**American Journal of Respiratory and Critical Care Medicine** : Quantitative Chromogenic Imprinted Gene In Situ Hybridization (QCIGISH) Technique Could Diagnose Lung Cancer Accurately](https://academic.oup.com/ajrccm/article-abstract/201/Supplement_1/A4452/8576191?login=true)
 
 ---
 <p style="font-size:11px">Page template forked from <a href="https://github.com/evanca/quick-portfolio">evanca</a></p>
