@@ -164,6 +164,18 @@ Life expectancy is a statistical measure that represents the average number of y
 
 ---
 
+### Cloud Services Exploratory Projects
+
+[<img src="https://img.shields.io/badge/AWS-blue?logoColor=blue&labelColor=white&style=for-the-badge" alt="AWS Badge"/>](https://aws.amazon.com/) [<img src="https://img.shields.io/badge/S3-blue?logoColor=blue&labelColor=white&style=for-the-badge" alt="S3 Badge"/>](https://aws.amazon.com/s3/) [<img src="https://img.shields.io/badge/Bedrock-blue?logoColor=blue&labelColor=white&style=for-the-badge" alt="Bedrock Badge"/>](https://aws.amazon.com/bedrock/)
+
+[**Generative Artificial Intelligence** : Building a Managed Knowledge Base with Amazon Bedrock](https://johnpaulinepineda.github.io/AWS_CloudServicesExploratoryProjects_1/)
+
+This [project](https://johnpaulinepineda.github.io/AWS_CloudServicesExploratoryProjects_1/) explores the implementation of a Retrieval-Augmented Generation (RAG) architecture using Amazon Bedrock Knowledge Bases, with a focus on enabling foundation models to generate contextually relevant responses grounded in user-provided documents. The objective was to understand how external knowledge repositories supplement the information encoded in foundation models, improving the relevance and factual grounding of generated responses. The implementation walkthrough was conducted within the Whizlabs AWS Sandbox Environment, providing a controlled setting for hands-on experimentation with AWS services and configurations. The workflow began with establishing an Amazon Simple Storage Service (Amazon S3) bucket as the source document repository, followed by configuring an Amazon Bedrock Managed Knowledge Base to orchestrate document ingestion, parsing, chunking, embedding generation, vector indexing, query transformation, vector-based retrieval, reranking, and foundation-model response generation with supporting citations. Following knowledge base creation and data synchronization, the Amazon Bedrock testing interface was used to examine how retrieved document passages provide contextual information for generated responses. Overall, the walkthrough demonstrated how Amazon Bedrock Knowledge Bases simplifies RAG implementation by managing essential ingestion, embedding, indexing, and retrieval operations, establishing practical familiarity with managed knowledge repositories and their integration into generative AI applications.
+
+<img src="images/ExplorationWalkthrough1_Summary.png?raw=true"/>
+
+---
+
 ### Machine Learning Exploratory Projects
 
 [<img src="https://img.shields.io/badge/Python-blue?logoColor=blue&labelColor=white&style=for-the-badge" alt="Python Badge"/>](https://www.python.org/) [<img src="https://img.shields.io/badge/Jupyter-blue?logoColor=blue&labelColor=white&style=for-the-badge" alt="Jupyter Badge"/>](https://jupyter.org/) [<img src="https://img.shields.io/badge/NannyML-blue?logoColor=blue&labelColor=white&style=for-the-badge" alt="NannyML Badge"/>](https://www.nannyml.com/)
